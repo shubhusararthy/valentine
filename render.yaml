@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: valentine-app
+    env: static
+    buildCommand: npm run build
+    staticPublishPath: ./dist
+    plan: free
